@@ -1,5 +1,4 @@
-# Andaaz Se — Dadi's Kitchen Wisdom, Visualized
-
+# Andaaz Se 
 Turn family cooking recordings (*"thoda sa ghee, jab rang badal jaaye tab doodh"*) into beginner-proof, visually grounded recipes using **Amazon S3**, **Amazon Transcribe**, **Strands Agents** (with **Amazon Bedrock** multimodal vision), and **`ffmpeg`** frame/clip alignment.
 
 ## Features
